@@ -1,0 +1,14 @@
+{
+  "name": "luna-remotion-demo",
+  "version": "1.0.0",
+  "description": "Remotion demo — Seuil Cosmic",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render SeuilCosmic out/seuil-cosmic.mp4",
+    "preview": "remotion preview"
+  },
+  "keywords": ["remotion", "video", "react"],
+  "author": "Luna",
+  "license": "MIT"
+}
